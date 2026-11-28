@@ -1,16 +1,1 @@
-[
-  {
-    "date": "2026-11-28",
-    "time": "14:30",
-    "league": "England League One",
-    "match": "MK Dons vs Notts County",
-    "bet": "БОЛЬШЕ 1.5 + Обе ДА"
-  },
-  {
-    "date": "2026-11-28",
-    "time": "14:30",
-    "league": "England League One",
-    "match": "Peterborough vs Cambridge",
-    "bet": "БОЛЬШЕ 1.5"
-  }
-]
+{"matches": []}
